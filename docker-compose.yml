@@ -1,0 +1,6 @@
+services:
+  anycable:
+    image: anycable/anycable-go:latest-alpine
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
