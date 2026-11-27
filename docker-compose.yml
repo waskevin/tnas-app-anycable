@@ -4,3 +4,14 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      ANYCABLE_HOST: 0.0.0.0
+      ANYCABLE_PUBLIC: "true"
+      ANYCABLE_PRESET: broker
+      ANYCABLE_REDIS_URL: redis://redis:6379/5
+    depends_on:
+      - redis
+    ports:
+      - "8080"
+  redis:
+    image: redis:6.2-alpine
+    restart: unless-stopped

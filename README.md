@@ -14,7 +14,7 @@
 docker run -d --name anycable --restart unless-stopped -e TZ=Asia/Shanghai anycable/anycable-go:latest-alpine
 ```
 
-请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
+AnyCable 使用官方 `ANYCABLE_HOST=0.0.0.0`、`ANYCABLE_PRESET=broker` 和 Redis 广播配置，WebSocket/健康端口为容器 8080；Compose 已包含 Redis 依赖。仓库不包含密码、令牌或私钥。
 
 ## 状态
 

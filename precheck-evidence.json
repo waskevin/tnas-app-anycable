@@ -1,0 +1,14 @@
+{
+  "number": 21,
+  "name": "AnyCable",
+  "dual_arch": true,
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "evidence": "http_screenshot",
+  "screenshot_path": "precheck-screenshots/anycable/x86_64/runtime-evidence.png",
+  "precheck_status": "pending",
+  "runtime_note": "x86_64 NAS AnyCable with official ANYCABLE_HOST=0.0.0.0, broker preset, and temporary Redis dependency returned HTTP 200 from /health; runtime evidence screenshot captured.",
+  "submission_status": "not_submitted"
+}
