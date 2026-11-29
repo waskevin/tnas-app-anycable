@@ -10,6 +10,8 @@
 
 ## 运行示例
 
+AnyCable 是自托管的实时 WebSocket/Action Cable 连接与广播服务，提供健康检查和广播端点；它是无状态连接层，Redis 仅用于广播协调，不保存业务数据库。官方默认服务端口为 8080，NAS 映射端口为 10021。
+
 ```bash
 docker run -d --name anycable --restart unless-stopped -e TZ=Asia/Shanghai anycable/anycable-go:latest-alpine
 ```
