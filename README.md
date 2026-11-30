@@ -1,6 +1,5 @@
 # AnyCable for TerraMaster TOS
 
-
 ## 应用信息
 
 - 上游项目：https://anycable.io/
@@ -16,8 +15,6 @@ docker run -d --name anycable --restart unless-stopped -e TZ=Asia/Shanghai anyca
 ```
 
 AnyCable 使用官方 `ANYCABLE_HOST=0.0.0.0`、`ANYCABLE_PRESET=broker` 和 Redis 广播配置，WebSocket/健康端口为容器 8080；Compose 已包含 Redis 依赖。仓库不包含密码、令牌或私钥。
-
-## 状态
 
 ## 应用简介
 
