@@ -7,8 +7,8 @@
     "arm64"
   ],
   "evidence": "http_screenshot",
-  "screenshot_path": "precheck-screenshots/anycable/x86_64/runtime-evidence.png",
-  "precheck_status": "pending",
-  "runtime_note": "x86_64 NAS AnyCable with official ANYCABLE_HOST=0.0.0.0, broker preset, and temporary Redis dependency returned HTTP 200 from /health; runtime evidence screenshot captured.",
+  "screenshot_path": "precheck-screenshots/anycable/x86_64/x86-health-200.png",
+  "precheck_status": "screenshot_captured",
+  "runtime_note": "NAS x86_64 AnyCable plus temporary Redis dependency started successfully; /health returned HTTP 200 and the rendered health response was captured on temporary port 10021; resources were cleaned.",
   "submission_status": "not_submitted"
 }
